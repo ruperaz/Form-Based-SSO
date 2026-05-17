@@ -1,0 +1,1 @@
+package com.example.authapi.dto; public record LoginResponse(String username,String prelogin){}

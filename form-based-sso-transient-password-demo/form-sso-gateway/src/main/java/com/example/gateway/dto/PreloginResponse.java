@@ -1,0 +1,1 @@
+package com.example.gateway.dto; public record PreloginResponse(String target, boolean preloginSuccess){}

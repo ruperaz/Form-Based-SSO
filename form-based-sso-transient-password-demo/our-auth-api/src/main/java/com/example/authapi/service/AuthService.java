@@ -1,0 +1,1 @@
+package com.example.authapi.service; import org.springframework.stereotype.*; @Service public class AuthService{public boolean authenticateWithSimulatedAd(String u,String p){return "alice".equals(u)&&"alice123".equals(p);} }
