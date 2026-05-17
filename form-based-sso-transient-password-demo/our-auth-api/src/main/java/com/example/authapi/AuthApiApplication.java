@@ -1,0 +1,1 @@
+package com.example.authapi; import org.springframework.boot.*; import org.springframework.boot.autoconfigure.*; @SpringBootApplication public class AuthApiApplication{public static void main(String[] a){SpringApplication.run(AuthApiApplication.class,a);}}

@@ -1,0 +1,14 @@
+{
+  "name": "form-based-sso-transient-password-demo",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "cd our-frontapp && npm run dev",
+    "dev:auth": "cd our-auth-api && mvn spring-boot:run",
+    "dev:legacy": "cd other-site-legacy && mvn spring-boot:run",
+    "dev:gateway": "cd form-sso-gateway && mvn spring-boot:run",
+    "dev": "concurrently \"npm run dev:auth\" \"npm run dev:legacy\" \"npm run dev:gateway\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}

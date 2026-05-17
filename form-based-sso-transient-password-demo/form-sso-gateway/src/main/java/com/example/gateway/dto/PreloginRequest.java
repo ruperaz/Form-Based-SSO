@@ -1,0 +1,1 @@
+package com.example.gateway.dto; import jakarta.validation.constraints.*; public record PreloginRequest(@NotBlank String mainUsername,@NotBlank String legacyUsername,@NotBlank String legacyPassword,@NotBlank String target){}

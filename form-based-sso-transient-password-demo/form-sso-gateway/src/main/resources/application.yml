@@ -1,0 +1,9 @@
+server:
+  port: 8082
+gateway:
+  open-ticket-secret: demo-open-ticket-secret-change-me-very-long
+  targets:
+    other-site:
+      base-url: http://localhost:8081
+      login-path: /login
+      dashboard-path: /dashboard

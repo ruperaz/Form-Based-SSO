@@ -1,0 +1,1 @@
+package com.example.authapi.dto; public record GatewayPreloginResponse(String target,boolean preloginSuccess){}
