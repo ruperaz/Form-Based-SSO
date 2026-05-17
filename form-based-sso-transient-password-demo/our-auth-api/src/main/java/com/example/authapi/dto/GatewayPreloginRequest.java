@@ -1,0 +1,1 @@
+package com.example.authapi.dto; public record GatewayPreloginRequest(String mainUsername,String legacyUsername,String legacyPassword,String target){}

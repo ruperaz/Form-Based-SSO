@@ -1,0 +1,12 @@
+server:
+  port: 8080
+app:
+  jwt:
+    secret: demo-app-secret-change-me-very-long-secret
+    expiration-minutes: 30
+  sso:
+    gateway-base-url: http://localhost:8082
+    open-ticket-secret: demo-open-ticket-secret-change-me-very-long
+    open-ticket-expiration-seconds: 60
+cors:
+  allowed-origin: http://localhost:3000
